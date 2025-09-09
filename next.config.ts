@@ -17,6 +17,9 @@ const nextConfig = {
       },
     ],
   },
+  experimental: {
+    turbo: false, // disable Turbopack on Vercel, use Webpack instead
+  },
 };
 
 module.exports = nextConfig;
